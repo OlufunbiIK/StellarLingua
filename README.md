@@ -21,6 +21,7 @@ Most language apps are closed ecosystems. StellarLingua is different:
 ---
 
 ## 🧠 How It Works
+
 ```
 Learner                     Contributor                  Native Speaker Verifier
    │                              │                               │
@@ -42,6 +43,7 @@ Track streaks             Build contributor rank         Unlock governance right
 ## 🏗 Architecture
 
 StellarLingua is a **monorepo** built for scale and contributor-friendliness.
+
 ```
 stellarlingua/
 ├── apps/
@@ -82,26 +84,26 @@ stellarlingua/
 
 ## 🛠 Tech Stack
 
-| Layer | Technology |
-|---|---|
-| **Frontend** | Next.js 14, React, TypeScript, Tailwind CSS, Zustand |
-| **Backend** | NestJS, TypeORM, PostgreSQL |
-| **Blockchain** | Stellar (Soroban smart contracts), stellar-sdk |
-| **Auth** | JWT + Stellar wallet signature |
-| **Testing** | Jest, React Testing Library, Playwright (E2E) |
-| **Infra** | Docker, GitHub Actions CI/CD |
-| **Package Manager** | pnpm workspaces |
+| Layer               | Technology                                           |
+| ------------------- | ---------------------------------------------------- |
+| **Frontend**        | Next.js 14, React, TypeScript, Tailwind CSS, Zustand |
+| **Backend**         | NestJS, TypeORM, PostgreSQL                          |
+| **Blockchain**      | Stellar (Soroban smart contracts), stellar-sdk       |
+| **Auth**            | JWT + Stellar wallet signature                       |
+| **Testing**         | Jest, React Testing Library, Playwright (E2E)        |
+| **Infra**           | Docker, GitHub Actions CI/CD                         |
+| **Package Manager** | pnpm workspaces                                      |
 
 ---
 
 ## 🌐 Languages We're Building For
 
-| Region | Languages |
-|---|---|
-| West Africa | Yoruba, Igbo, Hausa, Twi, Wolof |
-| East Africa | Swahili, Amharic, Tigrinya |
-| Global | Spanish, French, Portuguese, Arabic, Mandarin |
-| Indigenous | Community-nominated each quarter |
+| Region      | Languages                                     |
+| ----------- | --------------------------------------------- |
+| West Africa | Yoruba, Igbo, Hausa, Twi, Wolof               |
+| East Africa | Swahili, Amharic, Tigrinya                    |
+| Global      | Spanish, French, Portuguese, Arabic, Mandarin |
+| Indigenous  | Community-nominated each quarter              |
 
 > 💡 Want to add a language? Open a Language Request issue
 
@@ -127,6 +129,7 @@ stellarlingua/
 - Docker (optional but recommended)
 
 ### Installation
+
 ```bash
 # Clone the repository
 git clone https://github.com/your-username/stellarlingua.git
@@ -150,6 +153,7 @@ pnpm dev
 ```
 
 ### Running Individual Apps
+
 ```bash
 pnpm --filter web dev    # Frontend → http://localhost:3000
 pnpm --filter api dev    # Backend  → http://localhost:4000
@@ -160,7 +164,8 @@ pnpm test                # Run all tests
 
 ## 🗺 Roadmap
 
-### Phase 1 — Foundation *(Current)*
+### Phase 1 — Foundation _(Current)_
+
 - [ ] Core lesson engine (vocabulary, listening, sentences)
 - [ ] User authentication
 - [ ] Streak & progress tracking
@@ -168,18 +173,21 @@ pnpm test                # Run all tests
 - [ ] Initial languages: Yoruba, Spanish, French
 
 ### Phase 2 — Rewards
+
 - [ ] Stellar wallet integration
 - [ ] Lesson completion micro-rewards
 - [ ] Contributor reward system
 - [ ] Native speaker verification flow
 
 ### Phase 3 — Governance
+
 - [ ] Community voting on lessons
 - [ ] DAO-style contributor governance
 - [ ] Language nomination process
 - [ ] On-chain certificates & NFT badges
 
 ### Phase 4 — Intelligence
+
 - [ ] AI pronunciation feedback
 - [ ] Adaptive lesson difficulty
 - [ ] Peer-to-peer speaking rooms
